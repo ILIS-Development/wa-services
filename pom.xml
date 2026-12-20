@@ -12,7 +12,6 @@
     <version>2024a</version>
     <name>Services Admin POM</name>
     <properties>
-        <endorsed.dir>${project.build.directory}/endorsed</endorsed.dir>
     </properties>
     <modules>
         <!-- Common Projects -->
